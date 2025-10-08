@@ -6,3 +6,4 @@ built/
 *.log
 coverage/
 .vscode/
+yarn-error.log
