@@ -7,3 +7,4 @@ built/
 coverage/
 .vscode/
 yarn-error.log
+dist/
